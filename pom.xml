@@ -59,6 +59,12 @@
             <version>8.3.1</version>
             <scope>runtime</scope>
         </dependency>
+        <dependency>
+            <groupId>com.github.javafaker</groupId>
+            <artifactId>javafaker</artifactId>
+            <version>1.0.2</version>
+            <scope>compile</scope>
+        </dependency>
         <!--        &lt;!&ndash; Source: https://mvnrepository.com/artifact/org.grails.plugins/xml-validator &ndash;&gt;-->
         <!--        <dependency>-->
         <!--            <groupId>org.grails.plugins</groupId>-->
