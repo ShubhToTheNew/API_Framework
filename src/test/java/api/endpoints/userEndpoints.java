@@ -21,7 +21,7 @@ public class userEndpoints {
     public static Response  Read_User(String UserName)
     {
         Response res = given()
-                .pathParams("Username",UserName)
+                .pathParams("username",UserName)
                 .when()
                 .get(Routes.Get_url);
 
@@ -36,7 +36,7 @@ public class userEndpoints {
                 .contentType(ContentType.JSON)
                 .accept(ContentType.JSON)
                 .body(payload)
-                .pathParams("Username",UserName)
+                .pathParams("username",UserName)
                 .when()
                 .put(Routes.update_url);
 
@@ -46,7 +46,7 @@ public class userEndpoints {
     public static Response  Delete_User(String UserName)
     {
         Response res = given()
-                .pathParams("Username",UserName)
+                .pathParams("username",UserName)
                 .when()
                 .delete(Routes.Delete_url);
 

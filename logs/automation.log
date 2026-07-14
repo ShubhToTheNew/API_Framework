@@ -1,0 +1,14 @@
+21:45:49.032 [main] INFO  api.test.UserTest - ***************  Creating User ****************
+21:45:53.808 [main] INFO  api.test.UserTest - ***************  User is created ****************
+21:45:53.818 [main] INFO  api.test.UserTest - ***************  fetch User By name ****************
+21:45:55.055 [main] INFO  api.test.UserTest - ***************   User is fetched sucessfully  ****************
+21:45:55.061 [main] INFO  api.test.UserTest - ***************  User Data is updated By name ****************
+21:45:56.241 [main] INFO  api.test.UserTest - ***************  User Data is updated ****************
+21:45:57.425 [main] INFO  api.test.UserTest - ***************  User Data is Deleted By name ****************
+22:40:26.817 [main] INFO  api.test.UserTest - ***************  Creating User ****************
+22:40:30.270 [main] INFO  api.test.UserTest - ***************  User is created ****************
+22:40:30.279 [main] INFO  api.test.UserTest - ***************  fetch User By name ****************
+22:40:32.022 [main] INFO  api.test.UserTest - ***************   User is fetched sucessfully  ****************
+22:40:32.024 [main] INFO  api.test.UserTest - ***************  User Data is updated By name ****************
+22:40:33.662 [main] INFO  api.test.UserTest - ***************  User Data is updated ****************
+22:40:35.237 [main] INFO  api.test.UserTest - ***************  User Data is Deleted By name ****************
